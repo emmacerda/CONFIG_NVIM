@@ -2,8 +2,8 @@ return {
     "saghen/blink.cmp",
     build = "cargo build --release", -- ou: version = "1.*"
     event = { "InsertEnter", "CmdlineEnter" },
-    dependencies = {
-        { "L3MON4D3/LuaSnip", version = "v2.*", build = "make install_jsregexp" },
+		dependencies = {
+			{ "L3MON4D3/LuaSnip", version = "v2.*", build = "make install_jsregexp" },
         "rafamadriz/friendly-snippets",
         -- "roginfarrer/cmp-css-variables",
         -- "saghen/blink.compat",
@@ -37,6 +37,7 @@ return {
 
             sources = {
                 default = { "lsp", "path", "snippets", "buffer" },
+				min_keyword_length = 5,
             },
 
             cmdline = {

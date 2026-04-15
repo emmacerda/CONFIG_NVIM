@@ -6,7 +6,7 @@ return {
     },
     config = function()
         local mason_lspconfig = require("mason-lspconfig")
-        -- local capabilities = require("blink.cmp").get_lsp_capabilities()
+        local capabilities = require("blink.cmp").get_lsp_capabilities()
 
         local keymap = vim.keymap
 
