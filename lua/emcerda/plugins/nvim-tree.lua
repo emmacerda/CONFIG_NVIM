@@ -45,6 +45,10 @@ return {
             },
         })
 
+		-- Force le fond de NvimTree à être transparent après son chargement
+vim.cmd([[highlight NvimTreeNormal guibg=NONE ctermbg=NONE]])
+vim.cmd([[highlight NvimTreeNormalNC guibg=NONE ctermbg=NONE]])
+
         -- set keymaps
         local keymap = vim.keymap -- for conciseness
 

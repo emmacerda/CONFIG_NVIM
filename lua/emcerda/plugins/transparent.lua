@@ -1,0 +1,5 @@
+-- return
+-- {
+--     "xiyaowong/transparent.nvim",
+--     lazy = false, -- Charger au démarrage pour éviter le flash de couleur
+-- -- }
