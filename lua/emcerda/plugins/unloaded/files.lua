@@ -5,4 +5,3 @@
 --             require('mini.files').setup()
 --         end
 --     }
-return
