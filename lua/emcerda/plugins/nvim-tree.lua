@@ -56,6 +56,6 @@ vim.cmd([[highlight NvimTreeNormalNC guibg=NONE ctermbg=NONE]])
         keymap.set("n", "<leader>ef", "<cmd>NvimTreeFindFileToggle<CR>", { desc = "Toggle file explorer on current file" }) -- toggle file explorer on current file
         keymap.set("n", "<leader>ec", "<cmd>NvimTreeCollapse<CR>", { desc = "Collapse file explorer" }) -- collapse file explorer
         keymap.set("n", "<leader>er", "<cmd>NvimTreeRefresh<CR>", { desc = "Refresh file explorer" }) -- refresh file explorer
-		keymap.set("n", "<leader>ww", "<C-w>w", { desc = "Passer à la fenêtre suivante" })
+		keymap.set({"n","t"}, "<leader>ww", "<C-w>w", { desc = "Passer à la fenêtre suivante" })
     end
 }

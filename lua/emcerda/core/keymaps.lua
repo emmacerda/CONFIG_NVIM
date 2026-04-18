@@ -25,3 +25,6 @@ end, opts)
 --     local path = vim.api.nvim_buf_get_name(0)
 --     require("mini.files").open(path)
 -- end, opts)
+--- Move selected line/block down in visual mode
+keymap.set("v", "J", ":m '>+1<CR>gv=gv", { desc = "Move selected line/block down" })
+keymap.set("v", "K", ":m '<-2<CR>gv=gv", { desc = "Move selected line/block up" })
