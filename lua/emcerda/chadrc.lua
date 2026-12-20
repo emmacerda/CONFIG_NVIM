@@ -1,0 +1,24 @@
+-- -- -@type ChadrcConfig
+-- local M = {}
+--
+-- M.base46 = {
+--   theme = "onedark", -- garde ton thème actuel ici
+--
+--   hl_override = {
+--     -- Commentaires en blanc
+--     Comment = { fg = "#ffffff", italic = true },
+--     ["@comment"] = { fg = "#ffffff", italic = true },
+--
+--     -- Lignes d'indentation (indent-blankline / NvChad)
+--     IblIndent = { fg = "#ffffff" },
+--     IblScope = { fg = "#ffffff" },
+--
+--     -- Lignes d'indentation (snacks.nvim)
+--     SnacksIndent = { fg = "#ffffff" },
+--     SnacksIndentScope = { fg = "#ffffff" },
+--   },
+-- }
+--
+-- return M
+--
+

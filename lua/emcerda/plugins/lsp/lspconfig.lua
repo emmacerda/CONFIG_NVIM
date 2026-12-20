@@ -3,6 +3,7 @@ return {
     event = { "BufReadPre", "BufNewFile" },
     dependencies = {
         { "folke/neodev.nvim", opts = {} }, -- Enhanced Lua LSP for Neovim
+        "saghen/blink.cmp",
     },
     config = function()
         local mason_lspconfig = require("mason-lspconfig")

@@ -5,7 +5,7 @@ return {
   config = function()
     -- On définit les variables globales AVANT de charger le plugin
     vim.g.user = "emcerda"
-	vim.g.mail = "emcerda@learner.42.tech"
+    vim.g.mail = "emcerda@learner.42.tech"
 
     require("42header").setup({
       default_map = true, -- Mapping par défaut <F1>
